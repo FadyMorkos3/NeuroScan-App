@@ -1,0 +1,25 @@
+# NeuroScan Dependencies - Streamlit Cloud Compatible
+# Compatible with Python 3.11-3.13
+
+# Core Framework
+streamlit>=1.28.0
+
+# Deep Learning
+tensorflow>=2.15.0
+
+# Data Processing - Allow numpy 2.x for TensorFlow 2.20+ compatibility
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Visualization
+plotly>=5.17.0
+matplotlib>=3.8.0
+
+# Utilities
+requests>=2.31.0
+
+# Optional (for model download from Google Drive)
+gdown>=4.6.0
