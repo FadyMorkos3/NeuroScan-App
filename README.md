@@ -24,9 +24,9 @@ Advanced MRI brain scan analysis system using deep learning for automated tumor 
 | **Pituitary** | Adenomas affecting endocrine function and vision |
 | **No Tumor** | Normal findings or non-neoplastic disease |
 
-## 🚀 Live Demo
+## 🚀 Live App
 
-Visit the deployed application: [NeuroScan on Streamlit Cloud](https://fadymorkos3-neuroscan.streamlit.app)
+Visit the deployed application: [NeuroScan on Streamlit Cloud](https://neuroscan-app-lzbsggtrdfpu3dveh4mkkm.streamlit.app/)
 
 ## 📋 Requirements
 
